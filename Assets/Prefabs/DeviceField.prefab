@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5707211435249440973
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8370065618249525455}
+  - component: {fileID: 4401930406904953470}
+  m_Layer: 0
+  m_Name: DeviceField
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8370065618249525455
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5707211435249440973}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 362.70135, y: 1127.9678, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4401930406904953470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5707211435249440973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17b8b2a2f05f8184eabe912055ec14fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AetherOutpost.Gameplay.DeviceFieldVisual
+  hemisphereMaterial: {fileID: 2100000, guid: 6435b80cb5654e54885356a89cff4761, type: 2}
+  floorRingMaterial: {fileID: 2100000, guid: 29d433c500641bc40b0cee7a38e02825, type: 2}
+  hemisphereAlpha: 0.3
+  hemisphereLongitudeSegments: 64
+  hemisphereLatitudeSegments: 20
+  floorRingAlpha: 0.9
+  floorRingWidth: 0.06
+  floorRingHeightOffset: 0.005
+  floorRingSegments: 128
+  emissionIntensity: 2
+  initialColor: {r: 0, g: 1, b: 0, a: 1}
+  shimmerAlphaAmplitude: 0.3
+  shimmerBrightnessAmplitude: 0.15
+  shimmerSpeed: 0.6
+  uvScrollSpeed: {x: 0.03, y: 0}
+  useProceduralRings: 1
+  ringCount: 20
+  ringSpeed: 0.5
+  ringSharpness: 12
+  ringBaseAlpha: 0.45
+  ringPeakAlpha: 1
+  flickerFrequency: 20

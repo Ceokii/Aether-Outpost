@@ -1,0 +1,15 @@
+* -text
+*.cs diff=csharp
+*.fbx binary
+*.png binary
+*.wav binary
+*.jpg binary
+*.ttf binary
+*.tgz binary
+*.unity linguist-generated=true
+*.asset linguist-generated=true
+*.prefab linguist-generated=true
+*.meta linguist-generated=true
+Assets/UnityXRContent/** linguist-vendored
+Assets/TutorialInfo/** linguist-vendored
+Assets/Text[[:space:]]Mesh[[:space:]]Pro/** linguist-vendored

@@ -1,0 +1,235 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &235094613005072078
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3037389801369663946}
+  - component: {fileID: 6997387299160382535}
+  - component: {fileID: 7954864619509380359}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3037389801369663946
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 235094613005072078}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6997387299160382535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 235094613005072078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8846358112173ad4b8752f85780e5a63, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AetherOutpost.Core.GameManager
+  mainMenuSceneName: MainMenu
+  arGameplaySceneName: ARGameplay
+  enforceSpecLevelMatrix: 1
+  levels:
+  - levelNumber: 1
+    targetPhotos: 7
+    firstPhasePhotos: 5
+    minSpawnInterval: 10
+    maxSpawnInterval: 15
+    normalChancePercent: 100
+    toughChancePercent: 0
+    spiralChancePercent: 0
+    forceFirstSpawnNormal: 0
+    maxSameTypeInRow: 0
+    finalSpiralEnemies: 0
+    batteryMinSpawnInterval: 10
+    batteryMaxSpawnInterval: 20
+    narrativeText: "\u0416\u0438\u0442\u0435\u043B\u0438 \u0437\u0430\u0431\u0440\u043E\u0448\u0435\u043D\u043D\u043E\u0433\u043E
+      \u043A\u0432\u0430\u0440\u0442\u0430\u043B\u0430 \u0436\u0430\u043B\u0443\u044E\u0442\u0441\u044F
+      \u043D\u0430 \u0441\u0442\u0440\u0430\u043D\u043D\u044B\u0435 \u0441\u0438\u043B\u0443\u044D\u0442\u044B
+      \u043F\u043E \u043D\u043E\u0447\u0430\u043C. \u041D\u0430\u0448 \u044D\u043A\u0441\u043F\u0435\u0440\u0438\u043C\u0435\u043D\u0442\u0430\u043B\u044C\u043D\u044B\u0439
+      \u0414\u0435\u0432\u0430\u0439\u0441 \u0443\u043B\u0430\u0432\u043B\u0438\u0432\u0430\u0435\u0442
+      \u044D\u0444\u0438\u0440\u043D\u044B\u0435 \u043A\u043E\u043B\u0435\u0431\u0430\u043D\u0438\u044F
+      \u0438 \u043F\u0440\u0438\u0442\u044F\u0433\u0438\u0432\u0430\u0435\u0442 \u0438\u0445
+      \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A. \u0423\u0441\u0442\u0430\u043D\u043E\u0432\u0438
+      \u0414\u0435\u0432\u0430\u0439\u0441, \u0434\u043E\u0436\u0434\u0438\u0441\u044C
+      \u0433\u043E\u0441\u0442\u0435\u0439 \u0438 \u0437\u0430\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\u0440\u0443\u0439
+      \u0438\u0445 \u0432\u0441\u043F\u044B\u0448\u043A\u043E\u0439 \u043A\u0430\u043C\u0435\u0440\u044B."
+  - levelNumber: 2
+    targetPhotos: 11
+    firstPhasePhotos: 8
+    minSpawnInterval: 8
+    maxSpawnInterval: 12
+    normalChancePercent: 60
+    toughChancePercent: 40
+    spiralChancePercent: 0
+    forceFirstSpawnNormal: 1
+    maxSameTypeInRow: 2
+    finalSpiralEnemies: 0
+    batteryMinSpawnInterval: 8
+    batteryMaxSpawnInterval: 16
+    narrativeText: "\u041F\u0435\u0440\u0432\u044B\u0435 \u0441\u043D\u0438\u043C\u043A\u0438
+      \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0434\u0438\u043B\u0438: \u0441\u0443\u0449\u043D\u043E\u0441\u0442\u0438
+      \u0440\u0435\u0430\u043B\u044C\u043D\u044B. \u041D\u043E \u0441\u0438\u0433\u043D\u0430\u043B
+      \u0443\u0441\u0438\u043B\u0438\u043B\u0441\u044F, \u0438 \u0441\u0440\u0435\u0434\u0438
+      \u043D\u0438\u0445 \u043F\u043E\u044F\u0432\u0438\u043B\u0438\u0441\u044C \u0431\u043E\u043B\u0435\u0435
+      \u0441\u0442\u043E\u0439\u043A\u0438\u0435 \u043E\u0441\u043E\u0431\u0438 \u2014
+      \u043E\u0434\u043D\u043E\u0439 \u0432\u0441\u043F\u044B\u0448\u043A\u0438 \u0438\u043C
+      \u043C\u0430\u043B\u043E. \u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0439
+      \u0440\u0430\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u0435
+      \u0438 \u043D\u0435 \u043F\u043E\u0434\u043F\u0443\u0441\u043A\u0430\u0439
+      \u0438\u0445 \u043A \u0414\u0435\u0432\u0430\u0439\u0441\u0443."
+  - levelNumber: 3
+    targetPhotos: 19
+    firstPhasePhotos: 12
+    minSpawnInterval: 6
+    maxSpawnInterval: 9
+    normalChancePercent: 40
+    toughChancePercent: 30
+    spiralChancePercent: 30
+    forceFirstSpawnNormal: 1
+    maxSameTypeInRow: 2
+    finalSpiralEnemies: 2
+    batteryMinSpawnInterval: 6
+    batteryMaxSpawnInterval: 12
+    narrativeText: "\u0418\u0441\u0442\u043E\u0447\u043D\u0438\u043A \u0430\u043D\u043E\u043C\u0430\u043B\u0438\u0438
+      \u0441\u043E\u0432\u0441\u0435\u043C \u0440\u044F\u0434\u043E\u043C. \u0421\u0443\u0449\u043D\u043E\u0441\u0442\u0438
+      \u0441\u0442\u0430\u043B\u0438 \u0445\u0438\u0442\u0440\u0435\u0435: \u043D\u0435\u043A\u043E\u0442\u043E\u0440\u044B\u0435
+      \u043A\u0440\u0443\u0436\u0430\u0442 \u0432\u043E\u043A\u0440\u0443\u0433 \u0414\u0435\u0432\u0430\u0439\u0441\u0430,
+      \u0432\u044B\u0436\u0438\u0434\u0430\u044F \u043C\u043E\u043C\u0435\u043D\u0442
+      \u0434\u043B\u044F \u0440\u044B\u0432\u043A\u0430. \u0421\u043E\u0431\u0435\u0440\u0438
+      \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435 \u0434\u043E\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u044C\u0441\u0442\u0432\u0430
+      \u0438 \u0437\u0430\u0432\u0435\u0440\u0448\u0438 \u0440\u0430\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u0435."
+  levelNarrativeTexts:
+  - "\u0411\u044B\u043B\u0438 \u0437\u0430\u0444\u0438\u043A\u0441\u0438\u0440\u043E\u0432\u0430\u043D\u044B
+    \u0430\u043D\u043E\u043C\u0430\u043B\u044C\u043D\u044B\u0435 \u043A\u043E\u043B\u0435\u0431\u0430\u043D\u0438\u044F
+    \u0432 \u0432\u0430\u0448\u0435\u043C \u0440\u0435\u0433\u0438\u043E\u043D\u0435.
+    \u0412\u044B \u2014 \u0432\u0435\u0434\u0443\u0449\u0438\u0439 \u0434\u0435\u0442\u0435\u043A\u0442\u0438\u0432
+    \u044D\u0442\u043E\u0433\u043E \u0434\u0435\u043B\u0430.\r\n\u0412\u0430\u043C
+    \u0431\u044B\u043B \u043F\u0440\u0435\u0434\u043B\u043E\u0436\u0435\u043D \u0438\u043D\u043D\u043E\u0432\u0430\u0446\u0438\u043E\u043D\u043D\u044B\u0439
+    \u0434\u0435\u0432\u0430\u0439\u0441, \u043A\u043E\u0442\u043E\u0440\u044B\u0439
+    \u043F\u0440\u0438\u0432\u043B\u0435\u043A\u0430\u0435\u0442 \u0430\u043D\u043E\u043C\u0430\u043B\u044C\u043D\u044B\u0435
+    \u043E\u0431\u044A\u0435\u043A\u0442\u044B. \u0421\u0434\u0435\u043B\u0430\u0439\u0442\u0435
+    \u0444\u043E\u0442\u043E\u0433\u0440\u0430\u0444\u0438\u044E \u043A\u0430\u0436\u0434\u043E\u0433\u043E
+    \u044D\u0442\u0438\u0445 \u0441\u0443\u0449\u0435\u0441\u0442\u0432, \u0447\u0442\u043E\u0431\u044B
+    \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u043D\u0435\u043E\u043F\u0440\u043E\u0432\u0435\u0440\u0436\u0438\u043C\u044B\u0435
+    \u0434\u043E\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u044C\u0441\u0442\u0432\u0430,
+    \u043D\u043E \u043D\u0435 \u043F\u043E\u0434\u043F\u0443\u0441\u043A\u0430\u0439\u0442\u0435
+    \u0438\u0445 \u043A \u0434\u0435\u0432\u0430\u0439\u0441\u0443. "
+  - "\u041F\u0435\u0440\u0432\u044B\u0435 \u0441\u043D\u0438\u043C\u043A\u0438 \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0434\u0438\u043B\u0438:
+    \u0441\u0443\u0449\u043D\u043E\u0441\u0442\u0438 \u0440\u0435\u0430\u043B\u044C\u043D\u044B.
+    \u041D\u043E \u0441\u0438\u0433\u043D\u0430\u043B \u0443\u0441\u0438\u043B\u0438\u043B\u0441\u044F,
+    \u0438 \u0441\u0440\u0435\u0434\u0438 \u043D\u0438\u0445 \u043F\u043E\u044F\u0432\u0438\u043B\u0438\u0441\u044C
+    \u0431\u043E\u043B\u0435\u0435 \u0441\u0442\u043E\u0439\u043A\u0438\u0435 \u043F\u0440\u043E\u0442\u0438\u0432\u043D\u0438\u043A\u0438.
+    \n\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0439\u0442\u0435 \u0440\u0430\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u0435."
+  - "\u0420\u0430\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u0435
+    \u043F\u043E\u0434\u0445\u043E\u0434\u0438\u0442 \u043A \u043A\u043E\u043D\u0446\u0443.
+    \u041E\u0434\u043D\u0430\u043A\u043E \u043D\u0435\u0445\u0432\u0430\u0442\u0430\u0435\u0442
+    \u0441\u043D\u0438\u043C\u043A\u0430 \u0435\u0449\u0435 \u043E\u0434\u043D\u043E\u0439
+    \u0430\u043D\u043E\u043C\u0430\u043B\u0438\u0438, \u043A\u043E\u0442\u043E\u0440\u0430\u044F
+    \u043D\u0435 \u0432\u0441\u0442\u0440\u0435\u0447\u0430\u043B\u0430\u0441\u044C
+    \u0440\u0430\u043D\u044C\u0448\u0435. \u0418\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F
+    \u043E \u043D\u0435\u0439 \u043E\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442.\r\n\u042D\u0442\u043E
+    \u0431\u0443\u0434\u0435\u0442 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\u0435
+    \u0432\u0430\u0448\u0435 \u0440\u0430\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u0435.
+    \u041E\u043D\u0438 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043D\u044B \u0443\u043D\u0438\u0447\u0442\u043E\u0436\u0438\u0442\u044C
+    \u0434\u0435\u0432\u0430\u0439\u0441, \u0431\u0443\u0434\u0435\u0442 \u043D\u0435\u043F\u0440\u043E\u0441\u0442\u043E."
+  finalResultTitle: "\u0420\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442 \u0420\u0430\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u044F"
+  finalResultText: "\u0414\u0435\u0432\u044F\u0442\u043D\u0430\u0434\u0446\u0430\u0442\u044C
+    \u0441\u043D\u0438\u043C\u043A\u043E\u0432, \u0438 \u043D\u0430 \u0432\u0441\u0435\u0445
+    \u043E\u0434\u043D\u043E \u0438 \u0442\u043E\u0436\u0435: \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u0430
+    \u043D\u0435 \u0432\u0438\u0434\u0438\u043C\u044B\u0435 \u0433\u043B\u0430\u0437\u0443,
+    \u043D\u043E \u043F\u043E\u044F\u0432\u043B\u044F\u044E\u0449\u0438\u0435\u0441\u044F
+    \u043F\u0440\u0438 \u0432\u0441\u043F\u044B\u0448\u043A\u0435.\r\n\u041F\u043E
+    \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u0430\u043C \u0440\u0430\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u0439,
+    \u0431\u044B\u043B\u043E \u0440\u0435\u0448\u0435\u043D\u043E \u043F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E
+    \u043E\u0431\u0435\u0437\u0432\u0440\u0435\u0434\u0438\u0442\u044C \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A
+    \u0430\u043D\u043E\u043C\u0430\u043B\u0438\u0439 \u0438 \u043F\u043E\u0434\u0430\u0432\u0438\u0442\u044C
+    \u0438\u0445 \u0441\u0438\u0433\u043D\u0430\u043B.\r\n\u0422\u0435\u043F\u0435\u0440\u044C
+    \u0442\u0443\u0442 \u0442\u0438\u0445\u043E, \u0440\u0430\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u044F
+    \u043F\u043E\u0434\u043E\u0448\u043B\u0438 \u043A \u043A\u043E\u043D\u0446\u0443."
+  audioMixer: {fileID: 24100000, guid: 5a720fd6ff5313845b195f7f6b4858e5, type: 2}
+  masterPitchParameter: MasterPitch
+  musicPitchParameter: MusicPitch
+  sfxPitchParameter: SFXPitch
+  dangerPitch: 0.67
+  dangerPitchTransitionDuration: 0.6
+  pausedMasterPitch: 0.5
+  pausePitchTransitionDuration: 0.3
+  pauseWhenApplicationLosesFocus: 1
+  victoryMusicPitch: 0.6
+  victoryPitchTransitionDuration: 0.5
+  logStateChanges: 1
+--- !u!114 &7954864619509380359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 235094613005072078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c33d9f142c081cd4e8247e5720189776, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AetherOutpost.Core.GameAudio
+  musicGroup: {fileID: -3008589700495410030, guid: 5a720fd6ff5313845b195f7f6b4858e5, type: 2}
+  sfxGroup: {fileID: -2320909975527396908, guid: 5a720fd6ff5313845b195f7f6b4858e5, type: 2}
+  music01: {fileID: 8300000, guid: 4a6077b8c44056d4abc277443bb78e62, type: 3}
+  music02: {fileID: 8300000, guid: 5065ee4d4e3eab74ca1898e8a5a54b3c, type: 3}
+  music03: {fileID: 8300000, guid: e5cd9f2755e29d141b774d703925d04b, type: 3}
+  music04: {fileID: 8300000, guid: 234f7296030a4e7459a36e3cf720bda0, type: 3}
+  music05: {fileID: 8300000, guid: e2360b8ad73a45342b2648028f3c7697, type: 3}
+  music06: {fileID: 8300000, guid: 6cf452ec91e75304aa6fec9887ea053d, type: 3}
+  music07: {fileID: 8300000, guid: d34cbd44bb8eccb4984cd979fe14a659, type: 3}
+  music08: {fileID: 8300000, guid: 5e8bfb5364a6b5f43ac95d9b7e5524d7, type: 3}
+  music09: {fileID: 8300000, guid: 85377d4b21b65c742af0347a4943399a, type: 3}
+  music10: {fileID: 8300000, guid: 30e78eceb63097f4ab7b3c8ab7a6a2c7, type: 3}
+  music11: {fileID: 8300000, guid: dbf2c87e381b59b40b825dbccdf37c6d, type: 3}
+  music12: {fileID: 8300000, guid: cd52fd80d14af014ab9eedfc15cd4ce5, type: 3}
+  music13: {fileID: 8300000, guid: de121038bab82964186b2b52545384b3, type: 3}
+  music14: {fileID: 8300000, guid: 7c703064bd364d341ba5314c7e92f7bc, type: 3}
+  music15: {fileID: 8300000, guid: b1d274cb81df6344ea62cbc8d3d5bb35, type: 3}
+  music16: {fileID: 8300000, guid: c53087adec566664d9ed8460f4e53e7c, type: 3}
+  sfx01: {fileID: 8300000, guid: 683dfa9e361fa9544867184a43d30522, type: 3}
+  sfx05: {fileID: 8300000, guid: 0aa80d81216f7764bbdc476ef42dc1ba, type: 3}
+  sfx06: {fileID: 8300000, guid: 7888b1500e2fb434bb2375f02fc1215c, type: 3}
+  sfx11: {fileID: 8300000, guid: a8987e32acdb0a844b9a414fad652d53, type: 3}
+  devicePrefab: {fileID: 6272446975687748452, guid: 88b67c75cd56f744e83d0b4b5a3c1e27, type: 3}
+  batteryPrefab: {fileID: 5638152455078625176, guid: 4cf896a9f8efb7648b9aee013d2d8d60, type: 3}
+  normalEnemyPrefab: {fileID: 892063674703742534, guid: 3e8850583cdc1f84dbd4c9b898a622ec, type: 3}
+  toughEnemyPrefab: {fileID: 892063674703742534, guid: 464165001466d9d499e9df612e2c985f, type: 3}
+  spiralEnemyPrefab: {fileID: 892063674703742534, guid: 81940821031f5df4bb8f52195c347929, type: 3}
+  preloadTimeout: 30
+  warmUpLevelPrefabs: 1
+  menuMusicVolume: 1
+  stingerVolume: 1
+  levelAmbientVolume: 1
+  phaseAmbientVolume: 1
+  dangerAmbientVolume: 1
+  sfxVolume: 1
+  menuCrossFade: 1.2
+  music02FadeOutOnBegin: 0.3
+  phaseCrossFade: 1.5
+  layerFadeIn: 1
+  layerFadeOut: 0.6
+  music04FadeOutOnLevelStart: 1
+  playMusic14AtOriginalSpeed: 1
+  playEndTracksAtOriginalSpeed: 1
